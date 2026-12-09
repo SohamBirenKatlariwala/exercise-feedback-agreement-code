@@ -1,0 +1,7 @@
+ed183a245a1b171638e422f7a288e5a8  videos.zip
+c75ae3fc13fcf16d7f4ca36b93849c74  3d_joints.zip
+dbfbc09d3f087482abc3f6c23bcf48bd  2d_joints.zip
+90b8fbd7445dd050bf27b17126c78fbe  Segmentation.csv
+5f2a5b886c6f794f03e1a8f642738c86  Segmentation.txt
+3f04a37cce43086b1ea1fa49f1e4514f  joints_names.txt
+40d7171ee72d44f40dfe54f941f0e083  marker_names.txt
